@@ -87,7 +87,6 @@ $ forge build
 
 ```shell
 $ forge fmt
-
 ```
 
 **Gas Snapshots:**
